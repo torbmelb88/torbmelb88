@@ -14,4 +14,13 @@ med ESPHome og Zigbee, og en del arbeid med AI-verktøy og MCP-servere.
 
 Begge kan prøves i demo-modus uten oppsett.
 
+**Fra smarthjemmet — bokhylledør til boden:**
+
+Veggmontert panel med kodelås (demo-koden i videoen er 1-2-3-4 😄) — riktig
+kode svinger hele bokhyllen opp og åpner boden bak.
+
+![Bokhyllen svinger opp etter kode på veggpanelet](bokhylledor.gif)
+
+🎬 [Full video med lyd](bokhylledor.mp4)
+
 📍 Innlandet · torbmelb@gmail.com
