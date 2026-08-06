@@ -21,6 +21,4 @@ kode svinger hele bokhyllen opp og åpner boden bak.
 
 ![Bokhyllen svinger opp etter kode på veggpanelet](bokhylledor.gif)
 
-🎬 [Full video med lyd](bokhylledor.mp4)
-
 📍 Innlandet · torbmelb@gmail.com
